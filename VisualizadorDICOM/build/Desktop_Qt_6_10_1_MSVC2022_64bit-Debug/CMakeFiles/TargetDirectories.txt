@@ -1,0 +1,5 @@
+C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug/CMakeFiles/VisualizadorDICOM.dir
+C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug/CMakeFiles/VisualizadorDICOM_autogen_timestamp_deps.dir
+C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug/CMakeFiles/VisualizadorDICOM_autogen.dir

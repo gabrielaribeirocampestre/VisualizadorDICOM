@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "VisualizadorDICOM",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "VisualizadorDICOM::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VisualizadorDICOM-Debug-30bbb1f1baec3f5ff13d.json",
+					"name" : "VisualizadorDICOM",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VisualizadorDICOM_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VisualizadorDICOM_autogen-Debug-478c8761a64f4a04f218.json",
+					"name" : "VisualizadorDICOM_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VisualizadorDICOM_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VisualizadorDICOM_autogen_timestamp_deps-Debug-0f107c3877bd6aa024ce.json",
+					"name" : "VisualizadorDICOM_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM/build/Desktop_Qt_6_10_1_MSVC2022_64bit-Debug",
+		"source" : "C:/Users/gabia/Documents/Vaga_CPP/VisualizadorDICOM"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
